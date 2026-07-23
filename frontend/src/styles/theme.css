@@ -1,0 +1,786 @@
+/* ===========================
+   GLOBAL THEME
+=========================== */
+
+.light-theme{
+
+    background:#eef4fb;
+
+    color:#212529;
+
+    min-height:100vh;
+
+}
+
+.dark-theme{
+
+    background:#0f172a;
+
+    color:#f8fafc;
+
+    min-height:100vh;
+
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.light-theme .card{
+
+    background:#ffffff;
+
+    color:#212529;
+
+    border:none;
+
+    border-radius:12px;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+
+}
+
+.dark-theme .card{
+
+    background:#1e293b;
+
+    color:#f8fafc;
+
+    border:1px solid #334155;
+
+    border-radius:12px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.45);
+
+}
+
+/* ===========================
+   CARD HEADERS
+=========================== */
+
+.light-theme .card-header{
+
+    color:white;
+
+}
+
+.dark-theme .card-header{
+
+    background:#334155 !important;
+
+    color:white !important;
+
+}
+
+/* ===========================
+   TABLES
+=========================== */
+
+.dark-theme table{
+
+    color:#f8fafc;
+
+}
+
+.dark-theme .table{
+
+    --bs-table-bg:#1e293b;
+
+    --bs-table-color:#f8fafc;
+
+    --bs-table-border-color:#475569;
+
+}
+
+.dark-theme .table-light{
+
+    --bs-table-bg:#334155;
+
+    --bs-table-color:#ffffff;
+
+}
+
+/* ===========================
+   FORM CONTROLS
+=========================== */
+
+.dark-theme .form-control,
+.dark-theme .form-select{
+
+    background:#334155;
+
+    color:white;
+
+    border:1px solid #475569;
+
+}
+
+.dark-theme .form-control::placeholder{
+
+    color:#94a3b8;
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.dark-theme .btn-outline-secondary{
+
+    color:white;
+
+    border-color:#94a3b8;
+
+}
+
+/* ===========================
+   TEXT
+=========================== */
+
+.dark-theme .text-muted{
+
+    color:#94a3b8 !important;
+
+}
+
+/* ===========================
+   TERMINAL
+=========================== */
+
+/* ===========================
+   TERMINAL - LIGHT
+=========================== */
+
+.light-theme .console-terminal{
+
+    background:#ffffff;
+
+    color:#212529;
+
+    border:1px solid #dee2e6;
+
+}
+
+/* ===========================
+   TERMINAL - DARK
+=========================== */
+
+.dark-theme .console-terminal{
+
+    background:#000000;
+
+    color:#00d26a;
+
+    border:1px solid #475569;
+
+}
+
+/* ==========================================
+   LOAD HARBOUR CARD HEADER COLORS
+========================================== */
+
+.light-theme .card-header{
+
+    color:white !important;
+
+    font-weight:600;
+
+}
+
+.light-theme .card-header.bg-primary{
+
+    background:#2563eb !important;
+
+}
+
+.light-theme .card-header.bg-success{
+
+    background:#059669 !important;
+
+}
+
+.light-theme .card-header.bg-info{
+
+    background:#06b6d4 !important;
+
+}
+
+.light-theme .card-header.bg-secondary{
+
+    background:#6b7280 !important;
+
+}
+
+
+/* ---------- DARK MODE ---------- */
+
+.dark-theme .card-header{
+
+    background:#334155 !important;
+
+    color:white !important;
+
+    border-bottom:1px solid #475569;
+
+}
+
+.dark-theme .list-group-item{
+
+    background:#334155;
+
+    color:white;
+
+    border-color:#475569;
+
+}
+
+.dark-theme tbody tr{
+
+    background:#1e293b;
+
+}
+
+.dark-theme tbody tr:hover{
+
+    background:#334155;
+
+}
+
+.dark-theme .btn-outline-primary{
+
+    color:#60a5fa;
+
+    border-color:#60a5fa;
+
+}
+
+.dark-theme .btn-outline-danger{
+
+    color:#f87171;
+
+    border-color:#f87171;
+
+}
+
+.card{
+
+    transition:all .25s ease;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-1px);
+
+}
+
+.card h2{
+
+    letter-spacing:1px;
+
+}
+
+.list-group-item{
+
+    border-radius:8px !important;
+
+    margin-bottom:8px;
+
+}
+
+body{
+
+    transition:
+
+        background-color .35s,
+
+        color .35s;
+
+}
+
+.brand-title{
+
+    color:#2563eb;
+
+    font-weight:800;
+
+    letter-spacing:.5px;
+
+}
+
+.dark-theme .brand-title{
+
+    color:#60a5fa;
+
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar{
+
+    width:220px;
+
+    height:calc(100vh - 90px);
+
+    position:sticky;
+
+    top:20px;
+
+    padding:20px 12px;
+
+    transition:width .3s ease;
+
+    overflow:hidden;
+
+    border-radius:12px;
+
+}
+
+.sidebar.collapsed{
+
+    width:78px;
+
+}
+
+.sidebar.collapsed .sidebar-item{
+
+    justify-content:center;
+
+}
+
+.sidebar.collapsed .sidebar-toggle{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.sidebar-toggle{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:8px;
+
+    padding:10px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
+
+.sidebar-item{
+
+    width:100%;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+.sidebar-icon{
+
+    font-size:18px;
+
+}
+
+.light-theme .sidebar{
+
+    background:white;
+
+    border-right:1px solid #dee2e6;
+
+}
+
+.dark-theme .sidebar{
+
+    background:#1e293b;
+
+    border-right:1px solid #475569;
+
+}
+
+.light-theme .sidebar-item{
+
+    background:white;
+
+    color:#212529;
+
+}
+
+.dark-theme .sidebar-item{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+.sidebar-item.active{
+
+    background:#2563eb !important;
+
+    color:white !important;
+
+    font-weight:600;
+
+    box-shadow:0 4px 12px rgba(37,99,235,.35);
+
+}
+
+.sidebar-item:hover{
+
+    transform:translateX(6px);
+
+    background:rgba(37,99,235,.10);
+
+}
+
+.sidebar-item span{
+
+    transition:opacity .2s ease;
+
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.light-theme .navbar-card{
+
+    background:#ffffff;
+
+}
+
+.dark-theme .navbar-card{
+
+    background:#1e293b;
+
+    color:#ffffff;
+
+    border:1px solid #475569;
+
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+/* Tablets */
+@media (max-width: 991.98px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: static;
+        padding: 12px;
+        margin-bottom: 20px;
+        border-right: none !important;
+    }
+
+    .sidebar.collapsed {
+        width: 100%;
+    }
+
+    .sidebar-item {
+        margin-top: 6px;
+    }
+
+    .sidebar-item:hover {
+        transform: none;
+    }
+
+    .sidebar-toggle {
+        margin-bottom: 10px;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+
+    .console-terminal {
+        max-height: 320px;
+        overflow: auto;
+    }
+
+}
+
+/* Phones */
+@media (max-width: 767.98px) {
+
+    .sidebar {
+
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+
+    }
+
+    .sidebar-item {
+
+        width: auto;
+        margin: 0;
+
+        justify-content: center;
+
+        padding: 10px 14px;
+
+    }
+
+    .sidebar-item span {
+
+        display: none;
+
+    }
+
+    .sidebar-icon {
+
+        font-size: 20px;
+
+    }
+
+    .sidebar-toggle {
+
+        width: 100%;
+
+    }
+
+    .card {
+
+        border-radius: 10px;
+
+    }
+
+    .table-responsive {
+
+        overflow-x: auto;
+
+    }
+
+    .btn {
+
+        width: 100%;
+        margin-bottom: 8px;
+
+    }
+
+}
+
+/* ==========================================
+   DRAG & DROP UPLOAD
+========================================== */
+
+.upload-drop-zone {
+
+    border: 2px dashed #2563eb;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    cursor: pointer;
+
+    transition: all .25s ease;
+
+    background: rgba(37,99,235,.03);
+
+}
+
+.upload-drop-zone:hover {
+
+    background: rgba(37,99,235,.08);
+
+}
+
+.upload-drop-zone.dragging {
+
+    background: rgba(37,99,235,.15);
+
+    transform: scale(1.02);
+
+    border-color: #1d4ed8;
+
+}
+
+.dark-theme .upload-drop-zone {
+
+    background: rgba(96,165,250,.06);
+
+    border-color: #60a5fa;
+
+}
+
+.dark-theme .upload-drop-zone.dragging {
+
+    background: rgba(96,165,250,.15);
+
+}
+
+/* ==========================================
+   UPLOADING OVERLAY
+========================================== */
+
+.upload-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(255,255,255,.72);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:20;
+
+    border-radius:12px;
+
+    backdrop-filter:blur(3px);
+
+}
+
+.dark-theme .upload-overlay{
+
+    background:rgba(15,23,42,.78);
+
+}
+
+.console-terminal{
+
+    max-height:400px;
+
+    overflow-y:auto;
+
+}
+
+.console-terminal::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.console-terminal::-webkit-scrollbar-thumb{
+
+    background:#6b7280;
+
+    border-radius:10px;
+
+}
+
+.console-terminal::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+.table thead th{
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 2;
+
+}
+
+.table tbody tr{
+
+    transition:all .2s ease;
+
+}
+
+.table tbody tr:hover{
+
+    transform:translateY(-1px);
+
+}
+
+.console-terminal::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+.console-terminal::-webkit-scrollbar-track{
+
+    background:#161b22;
+
+}
+
+.console-terminal::-webkit-scrollbar-thumb{
+
+    background:#4b5563;
+
+    border-radius:10px;
+
+}
+
+.console-terminal::-webkit-scrollbar-thumb:hover{
+
+    background:#6b7280;
+
+}
+
+.dashboard-card{
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 .75rem 1.5rem rgba(0,0,0,.12);
+
+}
+
+.btn{
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.btn:active{
+
+    transform:scale(.98);
+
+}
+
+.card-header{
+
+    transition:background-color .25s ease;
+
+}
