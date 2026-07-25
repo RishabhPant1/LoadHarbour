@@ -594,7 +594,7 @@ body{
 
     }
 
-    .sidebar-item span {
+    .sidebar-item > span:not(.sidebar-icon) {
 
         display: none;
 
