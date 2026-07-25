@@ -630,6 +630,58 @@ body{
 
     }
 
+    /* ---------- Mobile Light Theme Fix ---------- */
+
+    .light-theme {
+        background: #eef4fb;
+    }
+
+    .light-theme .card {
+        background: #ffffff;
+        color: #212529;
+        border: 1px solid #dee2e6;
+    }
+
+    .light-theme .navbar-card {
+        background: #ffffff;
+        color: #212529;
+    }
+
+    .light-theme .sidebar {
+        background: #ffffff;
+    }
+
+    .light-theme .sidebar-item {
+        background: #ffffff;
+        color: #212529;
+    }
+
+    .light-theme .table {
+        --bs-table-bg: #ffffff;
+        --bs-table-color: #212529;
+        --bs-table-border-color: #dee2e6;
+    }
+
+    .light-theme tbody tr {
+        background: #ffffff;
+    }
+
+    .light-theme tbody tr:hover {
+        background: #f8f9fa;
+    }
+
+    .light-theme .list-group-item {
+        background: #ffffff;
+        color: #212529;
+        border-color: #dee2e6;
+    }
+
+    .light-theme .console-terminal {
+        background: #ffffff;
+        color: #212529;
+        border: 1px solid #dee2e6;
+    }
+
 }
 
 /* ==========================================
