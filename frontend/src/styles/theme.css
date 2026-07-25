@@ -877,3 +877,43 @@ body{
     transition:background-color .25s ease;
 
 }
+
+/* ---------- FINAL THEME OVERRIDES ---------- */
+
+.light-theme {
+    background: #eef4fb !important;
+    color: #212529 !important;
+    min-height: 100vh;
+}
+
+.light-theme .container-fluid {
+    background: #eef4fb !important;
+}
+
+.light-theme .card {
+    background: #ffffff !important;
+    color: #212529 !important;
+}
+
+.light-theme .card-body {
+    background: #ffffff !important;
+    color: #212529 !important;
+}
+
+.light-theme .table,
+.light-theme table {
+    background: #ffffff !important;
+    color: #212529 !important;
+}
+
+.light-theme .list-group-item {
+    background: #ffffff !important;
+    color: #212529 !important;
+}
+
+.light-theme .form-control,
+.light-theme .form-select {
+    background: #ffffff !important;
+    color: #212529 !important;
+    border-color: #ced4da !important;
+}
